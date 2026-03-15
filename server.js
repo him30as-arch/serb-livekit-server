@@ -6,8 +6,8 @@ const PORT = 3000;
 
 // حط بياناتك هنا
 const LIVEKIT_URL = 'wss://serbapp-u027h6ct.livekit.cloud';
-const API_KEY = 'APImZv7wQ7cqa66';
-const API_SECRET = 'RUfzWNER6yQCNk2o4v6cx6ElLOgbIKG7fcxg6weqC3EA';
+const API_KEY = process.env.LIVEKIT_API_KEY
+const API_SECRET = process.env.LIVEKIT_API_SECRET
 
 app.get('/token', async (req, res) => {
   try {
